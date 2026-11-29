@@ -1,0 +1,11 @@
+# Privacidad de Tally Monitor
+
+- **Todo queda en tu computadora.** No hay servidores propios ni cuentas. Los datos viven en `%LOCALAPPDATA%\TallyMonitor` (Windows) `~/.local/share/TallyMonitor` (Linux) o `~/Library/Application Support/TallyMonitor` (macOS).
+- **Solo lectura.** El programa únicamente hace consultas GET a la API de Tally; no modifica ni borra nada allá.
+- **Tu API Key** se guarda cifrada con la protección de Windows (DPAPI) o, en Linux y macOS, en el llavero del sistema (Secret Service / Llavero de macOS), fuera de las bases y de las copias de seguridad; en el archivo `credentials.dat` solo queda una referencia opaca. Nunca se muestra, imprime, registra ni escribe en otro archivo.
+- **No se guardan** identificadores de respondiente, de sesión ni enlaces de vista previa o PDF.
+- **Respuestas abiertas:** se guardan localmente porque pueden ser lo más valioso de la encuesta, pero pueden contener datos personales que la gente escribió. En las exportaciones se ocultan correos, enlaces, @usuarios y números largos salvo que lo desactives.
+- **Registros (logs):** rotan solos y redactan cualquier clave `tly-…`.
+- **Informe de diagnóstico:** lo copiás vos y lo pegás donde quieras; no incluye claves, textos de respuestas ni nombres de cuentas o encuestas.
+- **Aviso de versión nueva:** viene **activado por defecto** y se apaga en Ajustes → Actualizaciones. Al abrir la app (como mucho una vez por hora) hace un `GET` a la API pública de GitHub (`api.github.com`, lista de versiones del proyecto) y descarga dos archivos pequeños de la última versión: el manifiesto `update.json` y su firma `update.json.sig`. **GitHub ve tu dirección IP** (como en cualquier visita web). No se envía ningún dato tuyo: ni API Key, ni cuentas, ni encuestas, ni identificadores, ni cookies. La app verifica la firma del manifiesto (RSA) y, si no es válida, descarta todo en silencio. No se instala nada: «Actualizar» solo abre la página de la versión en tu navegador. «Buscar ahora» consulta aunque el aviso esté apagado. Lo único que se guarda en tu equipo es la última versión conocida, sus novedades y la hora de la última consulta. La ventana «¿Qué hay de nuevo?» que aparece después de actualizar usa textos que ya vienen dentro de la app (sin red).
+- **Desinstalar:** el instalador te pregunta si querés conservar o borrar tus datos.

@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "es": [
+    "Primera versión pública de Tally Monitor.",
+    "Varias cuentas de Tally, con la API Key guardada de forma segura en tu equipo.",
+    "Estadísticas, filtros de tiempo, respuestas individuales anónimas y exportación a Excel, PDF, CSV y PNG.",
+    "Metas por encuesta, ritmo y tendencias, notas y etiquetas, y cruce de preguntas.",
+    "Avisos de respuestas nuevas y widgets para la pantalla de inicio (Android).",
+    "Español e Inglés.",
+    "Aviso de versiones nuevas, activado por defecto: se puede apagar en Ajustes."
+  ],
+  "en": [
+    "First public release of Tally Monitor.",
+    "Multiple Tally accounts, with the API Key stored securely on your device.",
+    "Statistics, time filters, anonymous individual responses, and export to Excel, PDF, CSV and PNG.",
+    "Per-survey goals, pace and trends, notes and tags, and question cross-tabs.",
+    "New-response alerts and home-screen widgets (Android).",
+    "English and Spanish.",
+    "New-version notice, on by default: you can turn it off in Settings."
+  ]
+}

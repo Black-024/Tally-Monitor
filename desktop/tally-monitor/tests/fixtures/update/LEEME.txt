@@ -1,0 +1,2 @@
+Fixtures de prueba (clave de PRUEBA, no es la real): test_public_key.b64 = clave pública (base64 DER SPKI);
+update.json firmado por la clave privada de prueba -> update.json.sig (base64). Para casos negativos, modificá bytes de update.json en los tests.
